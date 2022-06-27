@@ -1,3 +1,16 @@
 Welcome to the BPplus-Reservoir wiki!
 
-More to be added soon!
+Reservoir/excess pressure
+The reservoir-wave hypothesis grew out of work on [wave intensity analysis](https://kparker.bg-research.cc.ic.ac.uk/wave_intensity_web/welcome.html). However, it is independent of wave intensity.
+
+What are the reservoir and excess pressures?
+The reservoir hypothesis says that the measured pressure in an artery (or vein) can usefully be thought of as the sum of a reservoir pressure that is related to the global compliance and resistance of the arterial system and an excess pressure that depends on local conditions.
+
+P = Preservoir + Pexcess
+
+ 
+![Reservoir and excess pressure illustration](https://kparker.bg-research.cc.ic.ac.uk/res_press_web/pics/justin_rp_ex_pressure.jpg)
+
+Separation of the pressure waveform in the radial artery into reservoir and excess pressures
+
+
